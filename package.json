@@ -1,0 +1,39 @@
+{
+  "name": "particle-morph-library",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Reusable Three.js particle morph library for sphere-to-text animations with customizable colors and morph timing.",
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "example",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "threejs",
+    "particles",
+    "animation",
+    "text-morph",
+    "webgl",
+    "library"
+  ],
+  "author": "Reyhan",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.181.1"
+  },
+  "devDependencies": {
+    "vite": "^7.1.10"
+  }
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Particle Morph Library Demo</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #06080d;
+        --panel: rgba(10, 16, 28, 0.72);
+        --line: rgba(120, 211, 255, 0.25);
+        --accent: #7cf3ff;
+        --text: #ebf8ff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background:
+          radial-gradient(circle at top, rgba(0, 242, 255, 0.12), transparent 35%),
+          linear-gradient(180deg, #03050a 0%, #09101d 100%);
+        color: var(--text);
+      }
+
+      .page {
+        position: relative;
+        min-height: 100vh;
+      }
+
+      #scene {
+        position: absolute;
+        inset: 0;
+      }
+
+      .panel {
+        position: relative;
+        z-index: 1;
+        width: min(540px, calc(100% - 32px));
+        margin: 0 auto;
+        padding-top: 48px;
+      }
+
+      .card {
+        padding: 18px;
+        border: 1px solid var(--line);
+        border-radius: 22px;
+        background: var(--panel);
+        backdrop-filter: blur(14px);
+        box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+      }
+
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(1.4rem, 3vw, 2rem);
+      }
+
+      p {
+        margin: 0 0 18px;
+        color: rgba(235, 248, 255, 0.72);
+      }
+
+      .controls {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      input,
+      button {
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        min-height: 48px;
+      }
+
+      input {
+        flex: 1 1 260px;
+        padding: 0 18px;
+        background: rgba(255, 255, 255, 0.05);
+        color: var(--text);
+      }
+
+      button {
+        padding: 0 18px;
+        background: var(--accent);
+        color: #02151a;
+        font-weight: 700;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <div id="scene"></div>
+
+      <div class="panel">
+        <div class="card">
+          <h1>Particle Morph Library</h1>
+          <p>This demo uses the standalone scaffold, not your main project.</p>
+          <div class="controls">
+            <input id="text-input" type="text" maxlength="18" placeholder="Type text here" />
+            <button id="text-btn" type="button">Morph Text</button>
+            <button id="sphere-btn" type="button">Reset Sphere</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
